@@ -6,6 +6,7 @@ import {defineConfig} from 'vite';
 
 export default defineConfig(() => {
   return {
+    base: '/GDG-Munich-2026-Spider-Man-Game/',
     plugins: [
       react(),
       tailwindcss(),
