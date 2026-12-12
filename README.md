@@ -1,30 +1,20 @@
-# 🕷️ GDG Munich 2026 — Spider-Man Game
+<div align="center">
+<img width="1200" height="475" alt="GHBanner" src="https://ai.google.dev/static/site-assets/images/share-ais-513315318.png" />
+</div>
 
-A 2D comic-book-styled endless runner inspired by Spider-Man, built during the **Vibe Coding Workshop** at **GDG Munich 2026**.
+# Run and deploy your AI Studio app
 
-## ✨ About the Project
-I created this project after attending **GDG Munich 2026** and taking part in its **Vibe Coding Workshop**. The goal was to build a playable game in **HTML, CSS, and JavaScript**, combining endless running, web-swinging mobility, combat/dodging, and encounters against **3 main villains** in a comic-book aesthetic.
+This contains everything you need to run your app locally.
 
-## 🎮 Features
-- **2D Endless Runner** with automatic forward running across rooftops and obstacles.
-- **Comic-Book Visual Style** with bold panels, contrast, and graphic-novel energy.
-- **3 Main Villains** to face during a run *(replace with your final boss names, e.g., Green Goblin, Doctor Octopus, Venom)*.
-- **Action + Mobility Loop:** upward web pulls, continuous high-altitude swinging, and a spin maneuver with safe laser phasing and crate smashing.
+View your app in AI Studio: https://ai.studio/apps/fe89b1ad-ca29-4d35-a51a-63a72d1c639e
 
-## 🕹️ Controls
+## Run Locally
 
-| Action | Input | Behavior |
-| :--- | :--- | :--- |
-| **Shoot Web** | `Single Tap` / `Click` / `Space` | Fires a web overhead for an upward pull. Release to descend smoothly onto rooftops and run forward automatically. |
-| **High Web Swing** | `Click & Hold` / `Hold Space` | Holding down keeps Spider-Man high in the air swinging forward continuously without hopping. |
-| **Spin Attack & Dodge** | `Shift` / `Double Tap` / `Spin Button` | Spins in place without lunging forward, phases safely through lasers, smashes crates, and damages the boss on impact! |
+**Prerequisites:**  Node.js
 
-## 🛠️ Tech Stack
-- **HTML5**
-- **CSS3**
-- **JavaScript**
 
-## 🚀 Getting Started Locally
-1. Clone the repository:
-   ```bash
-   git clone [https://github.com/juliacassol/GDG-Munich-2026---Spider-Man-Game.git](https://github.com/juliacassol/GDG-Munich-2026---Spider-Man-Game.git)
+1. Install dependencies:
+   `npm install`
+2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
+3. Run the app:
+   `npm run dev`

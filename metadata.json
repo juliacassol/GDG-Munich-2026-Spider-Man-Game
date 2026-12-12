@@ -1,0 +1,8 @@
+{
+  "name": "Spider-Man: Urban Swing",
+  "description": "2D comic-book action platformer starring Spider-Man with web-swinging, spin attacks, and boss battles against Green Goblin, Doctor Octopus, and Venom.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

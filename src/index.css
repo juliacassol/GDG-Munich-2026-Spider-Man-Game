@@ -1,0 +1,81 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --font-display: 'Antonio', sans-serif;
+    --font-sans: 'Plus Jakarta Sans', system-ui, sans-serif;
+    --font-mono: 'JetBrains Mono', monospace;
+  }
+
+  html,
+  body,
+  #root {
+    height: 100%;
+    width: 100%;
+    margin: 0;
+    padding: 0;
+    font-family: var(--font-sans);
+    overscroll-behavior: none;
+    -webkit-tap-highlight-color: transparent;
+  }
+}
+
+.font-comic-display {
+  font-family: var(--font-display);
+  letter-spacing: 0.02em;
+}
+
+.font-comic-mono {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+}
+
+/* Padrão sutil de retícula (halftone) de HQ */
+.comic-halftone {
+  background-image: radial-gradient(rgba(15, 23, 42, 0.14) 1.25px, transparent 1.25px);
+  background-size: 8px 8px;
+}
+
+.comic-halftone-dark {
+  background-image: radial-gradient(rgba(255, 255, 255, 0.07) 1.25px, transparent 1.25px);
+  background-size: 10px 10px;
+}
+
+/* Borda e sombra dura característica de quadrinhos modernos */
+.comic-panel {
+  border: 3px solid #0f172a;
+  box-shadow: 5px 5px 0px #0f172a;
+}
+
+.comic-panel-sm {
+  border: 2.5px solid #0f172a;
+  box-shadow: 3px 3px 0px #0f172a;
+}
+
+.comic-btn {
+  border: 2.5px solid #0f172a;
+  box-shadow: 4px 4px 0px #0f172a;
+  transition: transform 120ms cubic-bezier(0.16, 1, 0.3, 1), box-shadow 120ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.comic-btn:hover {
+  transform: translate(-1px, -1px);
+  box-shadow: 5px 5px 0px #0f172a;
+}
+
+.comic-btn:active {
+  transform: translate(3px, 3px);
+  box-shadow: 1px 1px 0px #0f172a;
+}
+
+.touch-canvas {
+  touch-action: none;
+  user-select: none;
+  -webkit-user-select: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .comic-btn {
+    transition: none;
+  }
+}
